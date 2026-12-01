@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="240dp"
+    android:viewportWidth="400"
+    android:viewportHeight="240">
+    <!-- Background park / public square -->
+    <path android:fillColor="#E0F2FE" android:pathData="M0,0h400v150h-400z" />
+    <path android:fillColor="#DCFCE7" android:pathData="M0,150h400v90h-400z" />
+    <!-- Public building facade -->
+    <path android:fillColor="#FFFFFF" android:pathData="M50,46h300v126h-300z" />
+    <path android:fillColor="#0F2A56" android:pathData="M42,34h316v18h-316z" />
+    <!-- Windows -->
+    <path android:fillColor="#93C5FD" android:pathData="M78,74h44v34h-44z M142,74h44v34h-44z M214,74h44v34h-44z M278,74h44v34h-44z" />
+    <!-- Entrance canopy / damaged awning -->
+    <path android:fillColor="#1D4ED8" android:pathData="M155,122h90v50h-90z" />
+    <path android:fillColor="#EF4444" android:fillAlpha="0.85" android:pathData="M148,116 L252,126 L248,136 L146,126 Z" />
+    <!-- Walkway -->
+    <path android:fillColor="#CBD5E1" android:pathData="M160,172 L240,172 L275,240 L125,240 Z" />
+</vector>

@@ -1,0 +1,246 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk — FasTrack</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#0F2A56',
+        'on-primary-navy': '#FFFFFF',
+        'primary': '#1D4ED8',
+        'on-primary': '#FFFFFF',
+        'light-blue': '#DBEAFE',
+        'on-light-blue': '#1E3A8A',
+        'surface': '#F8FAFC',
+        'surface-container': '#FFFFFF',
+        'surface-subtle': '#F1F5F9',
+        'on-surface': '#0F172A',
+        'on-surface-variant': '#475569',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#F59E0B',
+        'on-warning': '#0F172A',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <main class="min-h-[884px] flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <header class="bg-gradient-to-br from-primary-navy via-primary-navy to-primary text-on-primary-navy px-gutter-lg pt-gutter-xl pb-10 rounded-b-xl flex flex-col gap-gutter-md relative overflow-hidden shadow-md">
+      <div class="absolute -top-12 -right-12 w-40 h-40 rounded-full bg-surface-container/10 pointer-events-none"></div>
+      <div class="flex items-center gap-gutter-sm relative z-10">
+        <div class="w-10 h-10 rounded-md bg-surface-container flex items-center justify-center text-primary-navy shadow-sm">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">fact_check</span>
+        </div>
+        <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-primary-navy">FasTrack</span>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs mt-gutter-xs relative z-10">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-primary-navy text-balance">
+          Selamat Datang di FasTrack
+        </h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-blue text-pretty">
+          Laporkan kerusakan fasilitas umum dengan mudah.
+        </p>
+      </div>
+    </header>
+
+    <section class="flex-1 flex flex-col justify-center px-gutter-lg py-gutter-lg">
+      <div class="bg-surface-container border border-outline/70 rounded-lg p-gutter-lg shadow-[0_10px_30px_-8px_rgba(15,42,86,0.10)] flex flex-col gap-gutter-lg">
+        <!-- Role selector for quick prototype demo -->
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Pilih Peran Akun (Demo)</span>
+          <div class="grid grid-cols-3 gap-gutter-sm" role="radiogroup" aria-label="Pilih peran">
+            <button type="button" onclick="selectRole(&#39;citizen&#39;)" id="role-citizen" class="role-btn min-h-[40px] rounded-md border border-primary bg-light-blue text-on-light-blue text-label-md font-label">
+              Warga
+            </button>
+            <button type="button" onclick="selectRole(&#39;admin&#39;)" id="role-admin" class="role-btn min-h-[40px] rounded-md border border-outline bg-surface text-on-surface-variant text-label-md font-label">
+              Admin
+            </button>
+            <button type="button" onclick="selectRole(&#39;tech&#39;)" id="role-tech" class="role-btn min-h-[40px] rounded-md border border-outline bg-surface text-on-surface-variant text-label-md font-label">
+              Petugas
+            </button>
+          </div>
+        </div>
+
+        <form id="login-form" onsubmit="handleLogin(event)" class="flex flex-col gap-gutter-md">
+          <!-- COMPONENT: input-field-icon -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Email</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-gutter-md pointer-events-none" aria-hidden="true">mail</span>
+              <input id="email-input" type="email" value="budi.santoso@warga.id" placeholder="nama@email.com" inputmode="email" required class="w-full min-h-[48px] pl-10 pr-gutter-md rounded-md bg-surface-container border border-outline text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-light-blue focus:outline-none">
+            </div>
+          </label>
+
+          <label data-component-id="input-field-password" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Kata Sandi</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-gutter-md pointer-events-none" aria-hidden="true">lock</span>
+              <input id="password-input" type="password" value="fastrack123" placeholder="Masukkan kata sandi" autocomplete="current-password" required class="w-full min-h-[48px] pl-10 pr-12 rounded-md bg-surface-container border border-outline text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-light-blue focus:outline-none">
+              <button type="button" onclick="togglePassword()" aria-label="Tampilkan atau sembunyikan kata sandi" class="absolute right-gutter-sm w-9 h-9 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-subtle">
+                <span id="eye-icon" class="material-symbols-outlined text-[20px]">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+              <input type="checkbox" checked class="w-4 h-4 rounded border-outline text-primary focus:ring-primary">
+              <span data-design-text-token="body-sm" class="text-body-sm text-on-surface">Ingat saya</span>
+            </label>
+            <button type="button" onclick="showResetNotice()" class="text-label-md font-label text-primary hover:underline">
+              Lupa kata sandi?
+            </button>
+          </div>
+
+          <div id="reset-notice" class="hidden rounded-md bg-light-blue text-on-light-blue px-gutter-md py-gutter-sm text-body-sm">
+            Tautan atur ulang kata sandi telah dikirim ke email Anda.
+          </div>
+
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-gutter-sm min-h-[48px] w-full px-gutter-xl py-gutter-md rounded-md bg-primary text-on-primary font-label hover:bg-primary-navy active:scale-[0.99] transition-colors duration-state-change ease-state-change mt-gutter-xs">
+            <span data-design-text-token="label-lg" class="text-label-lg">Masuk</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="text-center pb-gutter-md">
+      <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+        Belum punya akun?
+        <a href="../03-register/Register.html" class="font-label text-primary hover:underline">Daftar di sini</a>
+      </p>
+    </footer>
+  </main>
+
+  <script>
+    var activeRole = 'citizen';
+    var roleEmails = {
+      citizen: 'budi.santoso@warga.id',
+      admin: 'admin@fastrack.go.id',
+      tech: 'andi.teknisi@fastrack.go.id'
+    };
+    var roleTargets = {
+      citizen: '../04-citizen-home/CitizenHome.html',
+      admin: '../09-admin-home/AdminHome.html',
+      tech: '../14-tech-home/TechnicianHome.html'
+    };
+
+    function selectRole(role) {
+      activeRole = role;
+      document.getElementById('email-input').value = roleEmails[role];
+      var btns = document.querySelectorAll('.role-btn');
+      btns.forEach(function (b) {
+        b.className = 'role-btn min-h-[40px] rounded-md border border-outline bg-surface text-on-surface-variant text-label-md font-label';
+      });
+      var selected = document.getElementById('role-' + role);
+      selected.className = 'role-btn min-h-[40px] rounded-md border border-primary bg-light-blue text-on-light-blue text-label-md font-label';
+    }
+
+    function togglePassword() {
+      var input = document.getElementById('password-input');
+      var icon = document.getElementById('eye-icon');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.textContent = 'visibility_off';
+      } else {
+        input.type = 'password';
+        icon.textContent = 'visibility';
+      }
+    }
+
+    function showResetNotice() {
+      document.getElementById('reset-notice').classList.remove('hidden');
+    }
+
+    function handleLogin(e) {
+      e.preventDefault();
+      var email = document.getElementById('email-input').value.toLowerCase();
+      var target = roleTargets[activeRole];
+      if (email.includes('admin')) target = roleTargets.admin;
+      else if (email.includes('teknisi') || email.includes('petugas')) target = roleTargets.tech;
+      try {
+        localStorage.setItem('fastrack_role', activeRole);
+      } catch (err) {}
+      window.location.href = target;
+    }
+  </script>
+
+
+</body></html>

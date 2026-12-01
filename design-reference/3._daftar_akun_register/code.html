@@ -1,0 +1,189 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Akun — FasTrack</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#0F2A56',
+        'on-primary-navy': '#FFFFFF',
+        'primary': '#1D4ED8',
+        'on-primary': '#FFFFFF',
+        'light-blue': '#DBEAFE',
+        'on-light-blue': '#1E3A8A',
+        'surface': '#F8FAFC',
+        'surface-container': '#FFFFFF',
+        'surface-subtle': '#F1F5F9',
+        'on-surface': '#0F172A',
+        'on-surface-variant': '#475569',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#F59E0B',
+        'on-warning': '#0F172A',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <header class="bg-surface-container border-b border-outline px-gutter-lg py-gutter-md flex items-center gap-gutter-md sticky top-0 z-10">
+      <a href="../02-login/Login.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Kembali ke halaman masuk" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container border border-outline text-on-surface hover:bg-surface-subtle">
+        <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+      </a>
+      <h1 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Daftar Akun Warga</h1>
+    </header>
+
+    <main class="flex-1 px-gutter-lg py-gutter-xl flex flex-col justify-center gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs text-center">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary-navy">Buat Akun Baru</h2>
+        <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+          Lengkapi data diri Anda untuk mulai melaporkan fasilitas umum.
+        </p>
+      </div>
+
+      <form onsubmit="handleRegister(event)" class="bg-surface-container border border-outline rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <!-- COMPONENT: input-field-text -->
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Nama Lengkap</span>
+          <input type="text" placeholder="Contoh: Budi Santoso" required class="w-full min-h-[48px] px-gutter-md rounded-md bg-surface-container border border-outline text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-light-blue focus:outline-none">
+        </label>
+
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Email</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-gutter-md pointer-events-none" aria-hidden="true">mail</span>
+            <input type="email" placeholder="budi.santoso@warga.id" inputmode="email" required class="w-full min-h-[48px] pl-10 pr-gutter-md rounded-md bg-surface-container border border-outline text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-light-blue focus:outline-none">
+          </div>
+        </label>
+
+        <label data-component-id="input-field-tel" data-component-type="input-field" data-component-variant="tel" class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Nomor Telepon</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-gutter-md pointer-events-none" aria-hidden="true">call</span>
+            <input type="tel" placeholder="0812-3456-7890" inputmode="numeric" required class="w-full min-h-[48px] pl-10 pr-gutter-md rounded-md bg-surface-container border border-outline text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-light-blue focus:outline-none">
+          </div>
+        </label>
+
+        <label data-component-id="input-field-password" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Kata Sandi</span>
+          <input type="password" placeholder="Minimal 8 karakter" required class="w-full min-h-[48px] px-gutter-md rounded-md bg-surface-container border border-outline text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-light-blue focus:outline-none">
+        </label>
+
+        <label data-component-id="input-field-password-confirm" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Konfirmasi Kata Sandi</span>
+          <input type="password" placeholder="Ulangi kata sandi" required class="w-full min-h-[48px] px-gutter-md rounded-md bg-surface-container border border-outline text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-light-blue focus:outline-none">
+        </label>
+
+        <!-- COMPONENT: button-primary -->
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-gutter-sm min-h-[48px] w-full px-gutter-xl py-gutter-md rounded-md bg-primary text-on-primary font-label hover:bg-primary-navy active:scale-[0.99] transition-colors duration-state-change ease-state-change mt-gutter-sm">
+          <span data-design-text-token="label-lg" class="text-label-lg">Daftar Sekarang</span>
+        </button>
+      </form>
+
+      <p data-design-text-token="body-md" class="text-center text-body-md text-on-surface-variant">
+        Sudah punya akun?
+        <a href="../02-login/Login.html" class="font-label text-primary hover:underline">Masuk di sini</a>
+      </p>
+    </main>
+  </div>
+
+  <!-- Success Modal -->
+  <div id="register-modal" class="hidden fixed inset-0 z-50 bg-on-surface/50 flex items-center justify-center p-gutter-lg">
+    <div class="bg-surface-container rounded-xl p-gutter-xl max-w-xs w-full shadow-lg flex flex-col items-center text-center gap-gutter-md">
+      <div class="w-14 h-14 rounded-full bg-success-container text-on-success-container flex items-center justify-center">
+        <span class="material-symbols-outlined text-[28px]">check_circle</span>
+      </div>
+      <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Pendaftaran Berhasil</h3>
+      <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+        Akun Anda telah terdaftar. Silakan masuk untuk mulai melapor.
+      </p>
+      <a href="../04-citizen-home/CitizenHome.html" class="inline-flex items-center justify-center min-h-[48px] w-full rounded-md bg-primary text-on-primary font-label text-label-lg">
+        Lanjut ke Beranda
+      </a>
+    </div>
+  </div>
+
+  <script>
+    function handleRegister(e) {
+      e.preventDefault();
+      document.getElementById('register-modal').classList.remove('hidden');
+    }
+  </script>
+
+
+</body></html>

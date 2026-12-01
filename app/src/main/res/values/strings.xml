@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FasTrack</string>
+    <string name="app_tagline">Lapor Mudah, Fasilitas Terjaga</string>
+    <string name="splash_badge">Layanan Publik Digital</string>
+    <string name="splash_description">Pantau dan laporkan kerusakan fasilitas umum di sekitar Anda secara cepat dan transparan.</string>
+    <string name="splash_cta">Mulai Sekarang</string>
+    <string name="splash_footer">Versi 1.0 • Pemerintah Daerah Terintegrasi</string>
+
+    <string name="login_welcome">Selamat Datang di FasTrack</string>
+    <string name="login_subtitle">Laporkan kerusakan fasilitas umum dengan mudah.</string>
+    <string name="demo_role_label">Pilih Peran Akun (Demo)</string>
+    <string name="role_citizen">Warga</string>
+    <string name="role_admin">Admin</string>
+    <string name="role_technician">Petugas</string>
+    <string name="label_email">Email</string>
+    <string name="hint_email">nama@email.com</string>
+    <string name="label_password">Kata Sandi</string>
+    <string name="hint_password">Masukkan kata sandi</string>
+    <string name="remember_me">Ingat saya</string>
+    <string name="forgot_password">Lupa kata sandi?</string>
+    <string name="forgot_password_notice">Hubungi admin dinas atau gunakan akun demo: kata sandi fastrack123.</string>
+    <string name="btn_login">Masuk</string>
+    <string name="no_account_prompt">Belum punya akun?</string>
+    <string name="register_here">Daftar di sini</string>
+
+    <string name="register_title">Daftar Akun Warga</string>
+    <string name="register_heading">Buat Akun Baru</string>
+    <string name="register_subtitle">Lengkapi data diri Anda untuk mulai melaporkan fasilitas umum.</string>
+    <string name="label_full_name">Nama Lengkap</string>
+    <string name="hint_full_name">Contoh: Budi Santoso</string>
+    <string name="label_phone">Nomor Telepon</string>
+    <string name="hint_phone">0812-3456-7890</string>
+    <string name="hint_password_min">Minimal 8 karakter</string>
+    <string name="label_confirm_password">Konfirmasi Kata Sandi</string>
+    <string name="hint_confirm_password">Ulangi kata sandi</string>
+    <string name="btn_register">Daftar Sekarang</string>
+    <string name="has_account_prompt">Sudah punya akun?</string>
+    <string name="login_here">Masuk di sini</string>
+    <string name="register_success_title">Pendaftaran Berhasil</string>
+    <string name="register_success_desc">Akun Anda telah terdaftar. Anda siap mulai melaporkan fasilitas umum.</string>
+    <string name="continue_home">Lanjut ke Beranda</string>
+
+    <string name="nav_home">Beranda</string>
+    <string name="nav_reports">Laporan</string>
+    <string name="nav_create">Buat Laporan</string>
+    <string name="nav_profile">Profil</string>
+    <string name="nav_assign">Penugasan</string>
+    <string name="nav_stats">Statistik</string>
+    <string name="nav_my_tasks">Tugas Saya</string>
+    <string name="nav_history">Riwayat</string>
+</resources>

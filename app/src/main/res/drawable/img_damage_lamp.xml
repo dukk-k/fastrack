@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="240dp"
+    android:viewportWidth="400"
+    android:viewportHeight="240">
+    <!-- Dusk sky -->
+    <path android:fillColor="#1E293B" android:pathData="M0,0h400v165h-400z" />
+    <path android:fillColor="#334155" android:pathData="M0,105h400v60h-400z" />
+    <!-- Ground -->
+    <path android:fillColor="#0F172A" android:pathData="M0,165h400v75h-400z" />
+    <!-- Working distant lamp -->
+    <path android:fillColor="#64748B" android:pathData="M82,82h6v86h-6z M82,82h26v6h-26z" />
+    <path android:fillColor="#FDE047" android:fillAlpha="0.35" android:pathData="M78,88h56l-10,76h-36z" />
+    <path android:fillColor="#FEF08A" android:pathData="M98,86h16v6h-16z" />
+    <!-- Broken foreground streetlight -->
+    <path android:fillColor="#94A3B8" android:pathData="M225,38h10v134h-10z M225,38h68v10h-68z" />
+    <!-- Tilted broken lamp head -->
+    <path android:fillColor="#CBD5E1" android:pathData="M278,44 L318,56 L312,68 L272,56 Z" />
+    <!-- Spark / warning badge -->
+    <path android:fillColor="#F59E0B" android:pathData="M292,72 L302,72 L294,86 L305,86 L286,108 L292,90 L282,90 Z" />
+    <!-- Sidewalk curb -->
+    <path android:fillColor="#475569" android:pathData="M0,165h400v12h-400z" />
+</vector>

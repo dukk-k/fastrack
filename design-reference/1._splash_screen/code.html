@@ -1,0 +1,150 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FasTrack — Splash Screen</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#0F2A56',
+        'on-primary-navy': '#FFFFFF',
+        'primary': '#1D4ED8',
+        'on-primary': '#FFFFFF',
+        'light-blue': '#DBEAFE',
+        'on-light-blue': '#1E3A8A',
+        'surface': '#F8FAFC',
+        'surface-container': '#FFFFFF',
+        'surface-subtle': '#F1F5F9',
+        'on-surface': '#0F172A',
+        'on-surface-variant': '#475569',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#F59E0B',
+        'on-warning': '#0F172A',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-primary-navy text-on-primary-navy font-body antialiased">
+  <main class="min-h-[884px] flex flex-col justify-between px-gutter-xl py-gutter-xl relative overflow-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Urban city background image + scrim -->
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCtpt2q4_OgL51JDPvt0T8rgM2kT6SrsYiVYl1VuNBZtyGfHtXK94jLfqaEVd6xZWgXGlF-7H5QTCN-IPNBKQd-yweOlraLpXXvL0tKafWOgvabaFkRAnXvsAiZpCNmFcq7tJRuXeFWVvUCBARD9XgIu8n_14BeEOQmG5CSCXi0iMWgRwkbXitLb1KD0R95xBma5D9SJZEobp9KArZs-ixCzs1HvE0ZA_Zi7d1Mypk3RNxdkKKYWx3lEA" alt="Latar perkotaan modern Indonesia" class="absolute inset-0 w-full h-full object-cover pointer-events-none">
+    <div class="absolute inset-0 bg-gradient-to-b from-primary-navy/90 via-primary-navy/75 to-primary-navy/95 pointer-events-none"></div>
+
+    <div class="pt-gutter-xl flex justify-center relative z-10">
+      <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-md py-gutter-xs rounded-full bg-surface-container/15 text-on-primary border border-on-primary/20 inline-flex items-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-[16px]">verified_user</span>
+        Layanan Publik Digital
+      </span>
+    </div>
+
+    <section class="flex flex-col items-center text-center gap-gutter-lg my-auto relative z-10">
+      <div class="w-24 h-24 rounded-xl bg-surface-container shadow-lg ring-8 ring-on-primary/10 flex items-center justify-center">
+        <svg viewBox="0 0 64 64" class="w-14 h-14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo FasTrack">
+          <rect x="6" y="6" width="52" height="52" rx="14" fill="#DBEAFE"></rect>
+          <path d="M22 44V20H42V26H29V30H39V36H29V44H22Z" fill="#0F2A56"></path>
+          <circle cx="44" cy="40" r="6" fill="#1D4ED8"></circle>
+          <path d="M41.5 40L43.2 41.7L46.8 38.1" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-on-primary tracking-tight">
+          FasTrack
+        </h1>
+        <p data-design-text-token="title-md" class="font-title text-title-md text-light-blue">
+          Lapor Mudah, Fasilitas Terjaga
+        </p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary/90 max-w-[270px] mx-auto text-pretty">
+          Pantau dan laporkan kerusakan fasilitas umum di sekitar Anda secara cepat dan transparan.
+        </p>
+      </div>
+    </section>
+
+    <footer class="flex flex-col gap-gutter-md pb-gutter-lg relative z-10">
+      <a href="../02-login/Login.html" data-component-id="button-splash-cta" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm min-h-[48px] w-full px-gutter-xl rounded-md bg-surface-container text-primary-navy font-label hover:bg-light-blue transition-colors duration-state-change ease-state-change shadow-sm">
+        <span data-design-text-token="label-lg" class="text-label-lg">Mulai Sekarang</span>
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+      </a>
+      <p data-design-text-token="label-sm" class="text-center text-label-sm text-on-primary">
+        Versi 1.0 • Pemerintah Daerah Terintegrasi
+      </p>
+    </footer>
+  </main>
+
+
+</body></html>

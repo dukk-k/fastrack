@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="640dp"
+    android:viewportWidth="360"
+    android:viewportHeight="640">
+    <!-- Sky base -->
+    <path
+        android:fillColor="#0B2044"
+        android:pathData="M0,0h360v640h-360z" />
+    <!-- Subtle horizon glow -->
+    <path
+        android:fillColor="#173A73"
+        android:pathData="M0,260h360v380h-360z" />
+    <!-- Distant skyline silhouettes -->
+    <path
+        android:fillColor="#112C59"
+        android:pathData="M0,380 L28,380 L28,310 L56,310 L56,355 L82,355 L82,275 L122,275 L122,340 L146,340 L146,245 L190,245 L190,330 L220,330 L220,285 L260,285 L260,350 L292,350 L292,265 L334,265 L334,365 L360,365 L360,640 L0,640 Z" />
+    <!-- Midground buildings -->
+    <path
+        android:fillColor="#0D2347"
+        android:pathData="M14,420 L64,420 L64,340 L108,340 L108,405 L140,405 L140,320 L184,320 L184,395 L234,395 L234,345 L286,345 L286,415 L344,415 L344,640 L14,640 Z" />
+    <!-- Lit windows -->
+    <path
+        android:fillColor="#3B82F6"
+        android:fillAlpha="0.35"
+        android:pathData="M74,358h8v8h-8z M90,358h8v8h-8z M74,374h8v8h-8z M90,374h8v8h-8z M152,338h8v8h-8z M168,338h8v8h-8z M152,354h8v8h-8z M168,354h8v8h-8z M246,362h8v8h-8z M262,362h8v8h-8z" />
+    <!-- Street and road -->
+    <path
+        android:fillColor="#081630"
+        android:pathData="M0,520h360v120h-360z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:fillAlpha="0.3"
+        android:pathData="M30,575h45v5h-45z M110,575h45v5h-45z M195,575h45v5h-45z M280,575h45v5h-45z" />
+    <!-- Streetlamp glow circles -->
+    <path
+        android:fillColor="#60A5FA"
+        android:fillAlpha="0.18"
+        android:pathData="M50,480 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0" />
+    <path
+        android:fillColor="#60A5FA"
+        android:fillAlpha="0.18"
+        android:pathData="M268,480 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0" />
+</vector>

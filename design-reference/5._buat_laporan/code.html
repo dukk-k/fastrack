@@ -1,0 +1,222 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buat Laporan — FasTrack</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#0F2A56',
+        'on-primary-navy': '#FFFFFF',
+        'primary': '#1D4ED8',
+        'on-primary': '#FFFFFF',
+        'light-blue': '#DBEAFE',
+        'on-light-blue': '#1E3A8A',
+        'surface': '#F8FAFC',
+        'surface-container': '#FFFFFF',
+        'surface-subtle': '#F1F5F9',
+        'on-surface': '#0F172A',
+        'on-surface-variant': '#475569',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#F59E0B',
+        'on-warning': '#0F172A',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <header class="bg-primary-navy text-on-primary-navy px-gutter-lg pt-gutter-lg pb-8 flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <a href="../04-citizen-home/CitizenHome.html" aria-label="Kembali ke Beranda" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container/15 text-on-primary-navy hover:bg-surface-container/25">
+          <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+        </a>
+        <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container/15 text-on-primary-navy text-label-sm font-label">Warga</span>
+      </div>
+      <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-primary-navy">Buat Laporan Baru</h1>
+    </header>
+
+    <main class="-mt-4 relative z-10 flex-1 bg-surface rounded-t-xl px-gutter-lg pt-gutter-lg pb-gutter-lg">
+      <form onsubmit="submitReport(event)" class="flex flex-col gap-gutter-md">
+        <div class="bg-surface-container border border-outline/70 rounded-xl p-gutter-lg shadow-[0_4px_16px_-4px_rgba(15,23,42,0.05)] flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Kategori Kerusakan</span>
+            <select id="kategori" required class="w-full min-h-[48px] px-gutter-md rounded-md bg-surface-container border border-outline text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-light-blue focus:outline-none">
+              <option value="Jalan Rusak">Jalan Rusak</option>
+              <option value="Lampu Jalan Mati">Lampu Jalan Mati</option>
+              <option value="Drainase Tersumbat">Drainase Tersumbat</option>
+              <option value="Fasilitas Pendidikan">Fasilitas Pendidikan</option>
+              <option value="Fasilitas Kesehatan">Fasilitas Kesehatan</option>
+              <option value="Fasilitas Umum Lainnya">Fasilitas Umum Lainnya</option>
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Judul Laporan</span>
+            <input id="judul" type="text" value="Jalan Berlubang di Depan SDN 03" placeholder="Ringkas masalah yang ditemukan" required class="w-full min-h-[48px] px-gutter-md rounded-md bg-surface-container border border-outline text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-light-blue focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Deskripsi Kerusakan</span>
+            <textarea id="deskripsi" rows="3" required placeholder="Jelaskan kondisi kerusakan secara singkat" class="w-full p-gutter-md rounded-md bg-surface-container border border-outline text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-light-blue focus:outline-none">Lubang berdiameter sekitar 60 cm di lajur kiri jalan tepat di depan gerbang sekolah, membahayakan pengendara motor saat hujan.</textarea>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Lokasi Kejadian</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[20px] text-primary absolute left-gutter-md pointer-events-none" aria-hidden="true">location_on</span>
+              <input id="lokasi" type="text" value="Jl. Ahmad Yani No. 45, Bekasi" placeholder="Nama jalan, patokan, atau kelurahan" required class="w-full min-h-[48px] pl-10 pr-gutter-md rounded-md bg-surface-container border border-outline text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-light-blue focus:outline-none">
+            </div>
+          </label>
+        </div>
+
+        <!-- Photo Evidence Card -->
+        <div class="bg-surface-container border border-outline rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Unggah Foto Bukti</span>
+            <span data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">Sertakan foto jelas untuk mempercepat verifikasi petugas.</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <button type="button" onclick="selectPreview(&#39;road&#39;)" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-md border border-primary bg-light-blue text-on-light-blue font-label text-label-md">
+              <span class="material-symbols-outlined text-[18px]">photo_camera</span>
+              Kamera
+            </button>
+            <button type="button" onclick="selectPreview(&#39;drain&#39;)" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-md border border-outline bg-surface text-on-surface font-label text-label-md hover:bg-surface-subtle">
+              <span class="material-symbols-outlined text-[18px]">photo_library</span>
+              Galeri
+            </button>
+          </div>
+
+          <div class="relative rounded-md overflow-hidden border border-outline">
+            <img id="preview-img" src="https://lh3.googleusercontent.com/aida/ALJJyrB4eYVweqfM_cJk2jPKP4Lt9e4NxDChjgZ9APfq5xXw59Tt7DKrfY2JwHW-ZteeixKq84zEJWx8wmkhG-6WLbwfSS4rOIUvE3UWHQtwLcZ8-FhDBn0hQmzF-5b-oflOb5u0bk8XmfWgnOVdj344JpydLpDlSqYlGgcIzjnuWZr0vYIHuY6aM50yqjDE3V6XtmrkyNrpEH9moqsz2zHNjOW-ONnluLoZU9uHpkEwU6Y9HnPPk6Ul" alt="Pratinjau foto bukti kerusakan" class="w-full h-44 object-cover">
+            <span class="absolute bottom-gutter-sm left-gutter-sm px-gutter-sm py-gutter-xs rounded-full bg-on-surface/75 text-on-primary text-label-sm font-label">
+              Pratinjau Foto Bukti
+            </span>
+          </div>
+        </div>
+
+        <!-- Optional Info -->
+        <div class="bg-surface-container border border-outline rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-xs">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Informasi Tambahan (Opsional)</span>
+            <input type="text" placeholder="Contoh: Rawan macet saat jam pulang sekolah" class="w-full min-h-[48px] px-gutter-md rounded-md bg-surface-container border border-outline text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-light-blue focus:outline-none">
+          </label>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md pt-gutter-xs pb-gutter-lg">
+          <a href="../04-citizen-home/CitizenHome.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center min-h-[48px] px-gutter-lg rounded-md bg-surface-container border border-outline text-on-surface font-label hover:bg-surface-subtle">
+            <span data-design-text-token="label-lg" class="text-label-lg">Batal</span>
+          </a>
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center min-h-[48px] px-gutter-lg rounded-md bg-primary text-on-primary font-label hover:bg-primary-navy">
+            <span data-design-text-token="label-lg" class="text-label-lg">Kirim Laporan</span>
+          </button>
+        </div>
+      </form>
+    </main>
+  </div>
+
+  <!-- Success Confirmation Modal -->
+  <div id="submit-modal" class="hidden fixed inset-0 z-50 bg-on-surface/50 flex items-center justify-center p-gutter-lg">
+    <div class="bg-surface-container rounded-xl p-gutter-xl max-w-xs w-full shadow-lg flex flex-col items-center text-center gap-gutter-md">
+      <div class="w-14 h-14 rounded-full bg-success-container text-on-success-container flex items-center justify-center">
+        <span class="material-symbols-outlined text-[28px]">task_alt</span>
+      </div>
+      <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Laporan Terkirim!</h2>
+      <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+        Laporan Anda dengan ID <span class="font-mono text-primary">FT-2026-014</span> telah diterima sistem dan menunggu peninjauan admin.
+      </p>
+      <a href="../06-my-reports/MyReports.html" class="inline-flex items-center justify-center min-h-[48px] w-full rounded-md bg-primary text-on-primary font-label text-label-lg">
+        Lihat Laporan Saya
+      </a>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="c61f328711c8019f===../../images/damage_drain.jpg|||c52f1946a6ebf0d5===../../images/damage_road.jpg">
+    function selectPreview(type) {
+      var img = document.getElementById('preview-img');
+      img.src = type === 'drain' ? 'https://lh3.googleusercontent.com/aida/ALJJyrDUrVCW56B6yIF9PgksBMe7ykbOJnHedW-OSGRQmvRh8Ozyvc2AKxUUrdv01QktbyguS8Ek5xrlWLDY-LY_EJXfpG5ziCjvyV5grPxOZUQYiY4GWyygT1mZVUOAjNYRe43ONTY5nR_E61oBLCS3_9uKnsEqORpI8eHj6PQmaYoxJ93whO5i5NbNUPzf9CNNeLFJm9sk8q_YhIsIsV373gPnwgY2RSQzrt8l_M6CXNLQF5ZIrLKs4g' : 'https://lh3.googleusercontent.com/aida/ALJJyrB4eYVweqfM_cJk2jPKP4Lt9e4NxDChjgZ9APfq5xXw59Tt7DKrfY2JwHW-ZteeixKq84zEJWx8wmkhG-6WLbwfSS4rOIUvE3UWHQtwLcZ8-FhDBn0hQmzF-5b-oflOb5u0bk8XmfWgnOVdj344JpydLpDlSqYlGgcIzjnuWZr0vYIHuY6aM50yqjDE3V6XtmrkyNrpEH9moqsz2zHNjOW-ONnluLoZU9uHpkEwU6Y9HnPPk6Ul';
+    }
+    function submitReport(e) {
+      e.preventDefault();
+      document.getElementById('submit-modal').classList.remove('hidden');
+    }
+  </script>
+
+
+</body></html>

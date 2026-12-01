@@ -1,0 +1,224 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tugas Saya — Petugas FasTrack</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#0F2A56',
+        'on-primary-navy': '#FFFFFF',
+        'primary': '#1D4ED8',
+        'on-primary': '#FFFFFF',
+        'light-blue': '#DBEAFE',
+        'on-light-blue': '#1E3A8A',
+        'surface': '#F8FAFC',
+        'surface-container': '#FFFFFF',
+        'surface-subtle': '#F1F5F9',
+        'on-surface': '#0F172A',
+        'on-surface-variant': '#475569',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#F59E0B',
+        'on-warning': '#0F172A',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col pb-[96px]" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Dark Midnight Navy Header (Reference Middle Screen) -->
+    <header class="bg-primary-navy text-on-primary-navy px-gutter-lg pt-gutter-lg pb-8 flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <a href="../14-tech-home/TechnicianHome.html" aria-label="Kembali ke Beranda Petugas" class="w-10 h-10 rounded-full bg-surface-container/15 text-on-primary-navy flex items-center justify-center hover:bg-surface-container/25">
+          <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+        </a>
+        <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container/15 text-on-primary-navy text-label-sm font-label">Andi Pratama</span>
+      </div>
+      <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-primary-navy">Tugas Saya</h1>
+    </header>
+
+    <!-- Overlapping Light Sheet -->
+    <main class="-mt-4 relative z-10 flex-1 bg-surface rounded-t-xl px-gutter-lg pt-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm overflow-x-auto pb-gutter-xs">
+        <button type="button" onclick="setTaskFilter(&#39;semua&#39;)" data-filter="semua" class="task-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-primary-navy text-on-primary-navy text-label-md font-label">Semua</button>
+        <button type="button" onclick="setTaskFilter(&#39;menunggu&#39;)" data-filter="menunggu" class="task-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline/70 text-on-surface-variant text-label-md font-label">Menunggu</button>
+        <button type="button" onclick="setTaskFilter(&#39;dikerjakan&#39;)" data-filter="dikerjakan" class="task-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline/70 text-on-surface-variant text-label-md font-label">Dikerjakan</button>
+        <button type="button" onclick="setTaskFilter(&#39;selesai&#39;)" data-filter="selesai" class="task-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline/70 text-on-surface-variant text-label-md font-label">Selesai</button>
+      </div>
+
+      <!-- Task 1 -->
+      <article data-status="menunggu" class="task-card bg-surface-container border border-outline/70 rounded-xl p-gutter-lg shadow-[0_4px_16px_-4px_rgba(15,23,42,0.05)] flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span class="font-mono text-mono-sm text-primary">TGS-043 • FT-2026-014</span>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-warning-container text-on-warning-container text-label-sm font-label">Menunggu</span>
+        </div>
+        <h2 class="font-title text-title-md text-on-surface">Jalan Berlubang di Depan SDN 03</h2>
+        <div class="flex flex-col gap-gutter-xs text-body-sm text-on-surface-variant">
+          <span class="inline-flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-[16px]">category</span> Jalan Rusak</span>
+          <span class="inline-flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-[16px]">location_on</span> Jl. Ahmad Yani No. 45, Bekasi</span>
+        </div>
+        <footer class="pt-gutter-sm border-t border-outline/60 flex items-center justify-between">
+          <span class="text-label-sm text-on-surface-variant tabular-nums">24 Nov 2026</span>
+          <a href="../16-tech-task-detail/TechnicianTaskDetail.html?id=TGS-043" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-xs rounded-full bg-primary-navy text-on-primary-navy font-label text-label-md">
+            Buka Tugas
+            <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+          </a>
+        </footer>
+      </article>
+
+      <!-- Task 2 -->
+      <article data-status="dikerjakan" class="task-card bg-surface-container border border-outline/70 rounded-xl p-gutter-lg shadow-[0_4px_16px_-4px_rgba(15,23,42,0.05)] flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span class="font-mono text-mono-sm text-primary">TGS-042 • FT-2026-011</span>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-light-blue text-on-light-blue text-label-sm font-label">Dikerjakan</span>
+        </div>
+        <h2 class="font-title text-title-md text-on-surface">Lampu PJU Mati di Simpang Menteng</h2>
+        <div class="flex flex-col gap-gutter-xs text-body-sm text-on-surface-variant">
+          <span class="inline-flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-[16px]">category</span> Lampu Jalan Mati</span>
+          <span class="inline-flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-[16px]">location_on</span> Jl. HOS Cokroaminoto, Jakarta Pusat</span>
+        </div>
+        <footer class="pt-gutter-sm border-t border-outline/60 flex items-center justify-between">
+          <span class="text-label-sm text-on-surface-variant tabular-nums">23 Nov 2026</span>
+          <a href="../16-tech-task-detail/TechnicianTaskDetail.html?id=TGS-042" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-xs rounded-full bg-primary-navy text-on-primary-navy font-label text-label-md">
+            Buka Tugas
+            <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+          </a>
+        </footer>
+      </article>
+
+      <!-- Task 3 -->
+      <article data-status="selesai" class="task-card bg-surface-container border border-outline/70 rounded-xl p-gutter-lg shadow-[0_4px_16px_-4px_rgba(15,23,42,0.05)] flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span class="font-mono text-mono-sm text-primary">TGS-039 • FT-2026-008</span>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container text-label-sm font-label">Selesai</span>
+        </div>
+        <h2 class="font-title text-title-md text-on-surface">Saluran Drainase Tersumbat Sampah</h2>
+        <div class="flex flex-col gap-gutter-xs text-body-sm text-on-surface-variant">
+          <span class="inline-flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-[16px]">category</span> Drainase Tersumbat</span>
+          <span class="inline-flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-[16px]">location_on</span> Jl. Kemang Raya No. 18, Jakarta Selatan</span>
+        </div>
+        <footer class="pt-gutter-sm border-t border-outline/60 flex items-center justify-between">
+          <span class="text-label-sm text-on-surface-variant tabular-nums">20 Nov 2026</span>
+          <a href="../16-tech-task-detail/TechnicianTaskDetail.html?id=TGS-039" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-xs rounded-full bg-light-blue text-on-light-blue font-label text-label-md">
+            Lihat Detail
+            <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+          </a>
+        </footer>
+      </article>
+    </main>
+
+    <!-- Floating Pill Technician Bottom Navigation -->
+    <div class="fixed bottom-4 inset-x-4 z-20">
+      <nav aria-label="Navigasi Petugas" class="bg-surface-container/95 backdrop-blur-md border border-outline/70 rounded-full shadow-lg px-gutter-sm py-gutter-xs flex items-center justify-between">
+        <a href="../14-tech-home/TechnicianHome.html" aria-label="Beranda" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-[22px]">home</span>
+        </a>
+        <a href="../15-tech-tasks/TechnicianTasks.html" aria-current="page" class="px-gutter-lg py-gutter-sm rounded-full bg-primary-navy text-on-primary-navy flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">build</span>
+          <span class="text-label-md font-label">Tugas Saya</span>
+        </a>
+        <a href="../15-tech-tasks/TechnicianTasks.html?filter=selesai" aria-label="Riwayat" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-[22px]">history</span>
+        </a>
+        <a href="../08-profile/Profile.html" aria-label="Profil" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-[22px]">person</span>
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <script>
+    function setTaskFilter(status) {
+      document.querySelectorAll('.task-chip').forEach(function (c) {
+        c.className = c.getAttribute('data-filter') === status
+          ? 'task-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-primary-navy text-on-primary-navy text-label-md font-label'
+          : 'task-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline/70 text-on-surface-variant text-label-md font-label';
+      });
+      document.querySelectorAll('.task-card').forEach(function (card) {
+        card.style.display = status === 'semua' || card.getAttribute('data-status') === status ? 'flex' : 'none';
+      });
+    }
+    (function () {
+      var p = new URLSearchParams(window.location.search);
+      var f = p.get('filter');
+      if (f) setTaskFilter(f);
+    })();
+  </script>
+
+
+</body></html>

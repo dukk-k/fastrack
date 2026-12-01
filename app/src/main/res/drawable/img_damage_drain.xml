@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="240dp"
+    android:viewportWidth="400"
+    android:viewportHeight="240">
+    <!-- Concrete sidewalk & street -->
+    <path android:fillColor="#CBD5E1" android:pathData="M0,0h400v95h-400z" />
+    <path android:fillColor="#64748B" android:pathData="M0,95h400v145h-400z" />
+    <!-- Drainage curb channel -->
+    <path android:fillColor="#334155" android:pathData="M20,115h360v90h-360z" />
+    <!-- Water backup -->
+    <path android:fillColor="#0284C7" android:fillAlpha="0.45" android:pathData="M20,145h360v60h-360z" />
+    <!-- Metal grate bars -->
+    <path android:fillColor="#94A3B8" android:pathData="M70,122h14v76h-14z M104,122h14v76h-14z M138,122h14v76h-14z M172,122h14v76h-14z M206,122h14v76h-14z M240,122h14v76h-14z M274,122h14v76h-14z M308,122h14v76h-14z" />
+    <!-- Debris / leaves clogging grate -->
+    <path android:fillColor="#78350F" android:pathData="M115,138 C135,126 168,132 184,148 C196,162 172,178 142,175 C112,172 98,150 115,138 Z" />
+    <path android:fillColor="#A16207" android:pathData="M210,144 C232,135 268,140 278,158 C282,172 252,182 228,176 C206,170 198,154 210,144 Z" />
+</vector>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_navy">#0F2A56</color>
+    <color name="primary_navy_90">#E60F2A56</color>
+    <color name="primary_navy_75">#BF0F2A56</color>
+    <color name="primary_navy_45">#730F2A56</color>
+    <color name="on_primary_navy">#FFFFFF</color>
+
+    <color name="primary_blue">#1D4ED8</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="light_blue">#DBEAFE</color>
+    <color name="light_blue_50">#80DBEAFE</color>
+    <color name="on_light_blue">#1E3A8A</color>
+
+    <color name="app_background">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_95">#F2FFFFFF</color>
+    <color name="surface_15">#26FFFFFF</color>
+    <color name="surface_subtle">#F1F5F9</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="border_outline">#E2E8F0</color>
+    <color name="border_strong">#CBD5E1</color>
+
+    <color name="success">#16A34A</color>
+    <color name="on_success">#272727</color>
+    <color name="success_container">#DCFCE7</color>
+    <color name="on_success_container">#14532D</color>
+
+    <color name="warning">#F59E0B</color>
+    <color name="on_warning">#0F172A</color>
+    <color name="warning_container">#FEF3C7</color>
+    <color name="on_warning_container">#78350F</color>
+
+    <color name="danger">#DC2626</color>
+    <color name="on_danger">#FFFFFF</color>
+    <color name="danger_container">#FEE2E2</color>
+    <color name="on_danger_container">#7F1D1D</color>
+
+    <color name="scrim_dark">#800F172A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

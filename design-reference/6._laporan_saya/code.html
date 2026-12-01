@@ -1,0 +1,253 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laporan Saya — FasTrack</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#0F2A56',
+        'on-primary-navy': '#FFFFFF',
+        'primary': '#1D4ED8',
+        'on-primary': '#FFFFFF',
+        'light-blue': '#DBEAFE',
+        'on-light-blue': '#1E3A8A',
+        'surface': '#F8FAFC',
+        'surface-container': '#FFFFFF',
+        'surface-subtle': '#F1F5F9',
+        'on-surface': '#0F172A',
+        'on-surface-variant': '#475569',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#F59E0B',
+        'on-warning': '#0F172A',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col pb-[96px]" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Dark Midnight Navy Header (Reference Middle Screen) -->
+    <header class="bg-primary-navy text-on-primary-navy px-gutter-lg pt-gutter-lg pb-8 flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <a href="../04-citizen-home/CitizenHome.html" aria-label="Kembali ke Beranda" class="w-10 h-10 rounded-full bg-surface-container/15 text-on-primary-navy flex items-center justify-center hover:bg-surface-container/25">
+          <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+        </a>
+        <a href="../05-create-report/CreateReport.html" class="px-gutter-md py-gutter-xs rounded-full bg-surface-container/15 text-on-primary-navy text-label-md font-label inline-flex items-center gap-gutter-xs hover:bg-surface-container/25">
+          <span class="material-symbols-outlined text-[18px]">add</span>
+          Buat Baru
+        </a>
+      </div>
+
+      <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-primary-navy">Laporan Saya</h1>
+
+      <!-- White Pill Search Bar + Filter Button -->
+      <div class="flex items-center gap-gutter-sm">
+        <div class="relative flex-1 flex items-center">
+          <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-gutter-md pointer-events-none">search</span>
+          <input id="search-input" type="search" oninput="filterReports()" placeholder="Cari judul, ID, atau lokasi..." class="w-full min-h-[44px] pl-10 pr-gutter-md rounded-full bg-surface-container border-0 text-body-md text-on-surface placeholder:text-on-surface-variant focus:ring-2 focus:ring-light-blue focus:outline-none">
+        </div>
+        <button type="button" onclick="setStatusFilter(&#39;semua&#39;)" aria-label="Reset filter" class="w-11 h-11 rounded-full bg-surface-container text-primary-navy flex items-center justify-center shrink-0 shadow-sm">
+          <span class="material-symbols-outlined text-[20px]">tune</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Overlapping Rounded Light Sheet -->
+    <main id="reports-list" class="-mt-4 relative z-10 flex-1 bg-surface rounded-t-xl px-gutter-lg pt-gutter-lg flex flex-col gap-gutter-md">
+      <!-- Filter Chips -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto pb-gutter-xs">
+        <button type="button" onclick="setStatusFilter(&#39;semua&#39;)" data-filter="semua" class="filter-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-primary-navy text-on-primary-navy text-label-md font-label">Semua</button>
+        <button type="button" onclick="setStatusFilter(&#39;menunggu&#39;)" data-filter="menunggu" class="filter-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline/70 text-on-surface-variant text-label-md font-label">Menunggu</button>
+        <button type="button" onclick="setStatusFilter(&#39;diproses&#39;)" data-filter="diproses" class="filter-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline/70 text-on-surface-variant text-label-md font-label">Diproses</button>
+        <button type="button" onclick="setStatusFilter(&#39;selesai&#39;)" data-filter="selesai" class="filter-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline/70 text-on-surface-variant text-label-md font-label">Selesai</button>
+      </div>
+
+      <!-- Report Card 1 (Photo Bento Card) -->
+      <a href="../07-report-detail/ReportDetail.html?id=FT-2026-014" data-component-id="card-action" data-component-type="card" data-component-variant="action" data-status="menunggu" class="report-card relative rounded-xl overflow-hidden shadow-md block group">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB4eYVweqfM_cJk2jPKP4Lt9e4NxDChjgZ9APfq5xXw59Tt7DKrfY2JwHW-ZteeixKq84zEJWx8wmkhG-6WLbwfSS4rOIUvE3UWHQtwLcZ8-FhDBn0hQmzF-5b-oflOb5u0bk8XmfWgnOVdj344JpydLpDlSqYlGgcIzjnuWZr0vYIHuY6aM50yqjDE3V6XtmrkyNrpEH9moqsz2zHNjOW-ONnluLoZU9uHpkEwU6Y9HnPPk6Ul" alt="Jalan Berlubang di Depan SDN 03" class="w-full h-44 object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-primary-navy/95 via-primary-navy/45 to-transparent"></div>
+        <span data-design-text-token="label-sm" class="absolute top-3 left-3 px-gutter-md py-gutter-xs rounded-full bg-warning-container text-on-warning-container text-label-sm font-label">Menunggu</span>
+        <div class="absolute inset-x-0 bottom-0 p-gutter-lg flex items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-0.5 text-on-primary-navy">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-blue">FT-2026-014 • Jalan Rusak</span>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md">Jalan Berlubang Depan SDN 03</h2>
+            <span class="text-body-sm text-light-blue/90 tabular-nums">Jl. Ahmad Yani • 24 Nov 2026</span>
+          </div>
+          <span class="w-10 h-10 rounded-full bg-surface-container text-primary-navy flex items-center justify-center shrink-0 shadow-sm">
+            <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+          </span>
+        </div>
+      </a>
+
+      <!-- Report Card 2 & 3 (2-Column Photo Bento Grid like Reference Middle Screen) -->
+      <div class="grid grid-cols-2 gap-gutter-md">
+        <a href="../07-report-detail/ReportDetail.html?id=FT-2026-011" data-status="diproses" class="report-card relative rounded-xl overflow-hidden shadow-md block h-44">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCjK_9UL-OWsut8CGW8JhJMz03KVHy7zDtA70VpbEoc-qWWrX4YzOySz6vfcLzUA4Y1jA7y49yfbLs79qgNlL16oc12tlzYIHzfUF1Ztp36joojA4Dpav4wbEAt7Nj5_QLKYkWbvnIjwRhdcH7NvKYOCxZRn-Sks2ltySqgKZzwxAMie2WF9S0JkEOzorUzRYugqC9_UYN7bOVR20Ca5DHvuK5CpSzroUO6Vvs08EmBIzbUd_DNxW30LawEhVQ" alt="Lampu PJU Mati" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-primary-navy/95 via-primary-navy/40 to-transparent"></div>
+          <span class="absolute top-2.5 left-2.5 px-gutter-sm py-0.5 rounded-full bg-light-blue text-on-light-blue text-label-sm font-label">Diproses</span>
+          <div class="absolute inset-x-0 bottom-0 p-gutter-md flex items-end justify-between gap-1">
+            <div class="flex flex-col text-on-primary-navy">
+              <span class="font-title text-label-lg leading-tight">Lampu PJU Menteng</span>
+              <span class="font-mono text-mono-sm text-light-blue">22 Nov</span>
+            </div>
+            <span class="w-8 h-8 rounded-full bg-surface-container text-primary-navy flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+            </span>
+          </div>
+        </a>
+
+        <a href="../07-report-detail/ReportDetail.html?id=FT-2026-008" data-status="selesai" class="report-card relative rounded-xl overflow-hidden shadow-md block h-44">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUrVCW56B6yIF9PgksBMe7ykbOJnHedW-OSGRQmvRh8Ozyvc2AKxUUrdv01QktbyguS8Ek5xrlWLDY-LY_EJXfpG5ziCjvyV5grPxOZUQYiY4GWyygT1mZVUOAjNYRe43ONTY5nR_E61oBLCS3_9uKnsEqORpI8eHj6PQmaYoxJ93whO5i5NbNUPzf9CNNeLFJm9sk8q_YhIsIsV373gPnwgY2RSQzrt8l_M6CXNLQF5ZIrLKs4g" alt="Saluran Drainase Tersumbat" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-primary-navy/95 via-primary-navy/40 to-transparent"></div>
+          <span class="absolute top-2.5 left-2.5 px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container text-label-sm font-label">Selesai</span>
+          <div class="absolute inset-x-0 bottom-0 p-gutter-md flex items-end justify-between gap-1">
+            <div class="flex flex-col text-on-primary-navy">
+              <span class="font-title text-label-lg leading-tight">Drainase Kemang</span>
+              <span class="font-mono text-mono-sm text-light-blue">19 Nov</span>
+            </div>
+            <span class="w-8 h-8 rounded-full bg-surface-container text-primary-navy flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+            </span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Soft Ice-Blue Quick CTA Banner (Reference Bottom Card) -->
+      <a href="../05-create-report/CreateReport.html" class="bg-light-blue/50 border border-light-blue rounded-xl p-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-0.5">
+          <span class="font-title text-title-md text-primary-navy">Temukan Kerusakan Baru?</span>
+          <span class="text-body-sm text-on-light-blue">Laporkan cepat agar segera ditangani petugas.</span>
+        </div>
+        <span class="w-10 h-10 rounded-full bg-surface-container text-primary-navy flex items-center justify-center shrink-0 shadow-sm">
+          <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+        </span>
+      </a>
+    </main>
+
+    <!-- Floating Pill Citizen Bottom Navigation -->
+    <div class="fixed bottom-4 inset-x-4 z-20">
+      <nav aria-label="Navigasi Warga" class="bg-surface-container/95 backdrop-blur-md border border-outline/70 rounded-full shadow-lg px-gutter-sm py-gutter-xs flex items-center justify-between">
+        <a href="../04-citizen-home/CitizenHome.html" aria-label="Beranda" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-[22px]">home</span>
+        </a>
+        <a href="../06-my-reports/MyReports.html" aria-current="page" class="px-gutter-lg py-gutter-sm rounded-full bg-primary-navy text-on-primary-navy flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">assignment</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Laporan</span>
+        </a>
+        <a href="../05-create-report/CreateReport.html" aria-label="Buat Laporan" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-[22px]">add_circle</span>
+        </a>
+        <a href="../08-profile/Profile.html" aria-label="Profil" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-[22px]">person</span>
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <script>
+    var currentStatus = 'semua';
+    function setStatusFilter(status) {
+      currentStatus = status;
+      document.querySelectorAll('.filter-chip').forEach(function (chip) {
+        if (chip.getAttribute('data-filter') === status) {
+          chip.className = 'filter-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-primary-navy text-on-primary-navy text-label-md font-label';
+        } else {
+          chip.className = 'filter-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-surface-container border border-outline/70 text-on-surface-variant text-label-md font-label';
+        }
+      });
+      filterReports();
+    }
+
+    function filterReports() {
+      var q = document.getElementById('search-input').value.toLowerCase();
+      document.querySelectorAll('.report-card').forEach(function (card) {
+        var statusMatch = currentStatus === 'semua' || card.getAttribute('data-status') === currentStatus;
+        var textMatch = card.textContent.toLowerCase().includes(q);
+        card.style.display = statusMatch && textMatch ? 'block' : 'none';
+      });
+    }
+
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var f = params.get('filter');
+      if (f) setStatusFilter(f);
+    })();
+  </script>
+
+
+</body></html>

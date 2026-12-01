@@ -1,0 +1,250 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Statistik Laporan — Admin FasTrack</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#0F2A56',
+        'on-primary-navy': '#FFFFFF',
+        'primary': '#1D4ED8',
+        'on-primary': '#FFFFFF',
+        'light-blue': '#DBEAFE',
+        'on-light-blue': '#1E3A8A',
+        'surface': '#F8FAFC',
+        'surface-container': '#FFFFFF',
+        'surface-subtle': '#F1F5F9',
+        'on-surface': '#0F172A',
+        'on-surface-variant': '#475569',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#F59E0B',
+        'on-warning': '#0F172A',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.35px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col pb-[96px]" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Dark Midnight Navy Header -->
+    <header class="bg-primary-navy text-on-primary-navy px-gutter-lg pt-gutter-lg pb-8 flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <a href="../09-admin-home/AdminHome.html" aria-label="Kembali ke Beranda Admin" class="w-10 h-10 rounded-full bg-surface-container/15 text-on-primary-navy flex items-center justify-center hover:bg-surface-container/25">
+          <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+        </a>
+        <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container/15 text-on-primary-navy text-label-sm font-label">Nov 2026</span>
+      </div>
+      <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-primary-navy">Statistik Laporan</h1>
+    </header>
+
+    <!-- Overlapping Light Sheet -->
+    <main class="-mt-4 relative z-10 flex-1 bg-surface rounded-t-xl px-gutter-lg pt-gutter-lg flex flex-col gap-gutter-lg">
+      <!-- KPI Summary (with icons matching Screen 9) -->
+      <section class="grid grid-cols-2 gap-gutter-md items-stretch">
+        <div class="bg-surface-container border border-outline/70 rounded-xl p-gutter-lg shadow-[0_4px_16px_-4px_rgba(15,23,42,0.05)] flex items-center gap-gutter-md">
+          <div class="w-10 h-10 rounded-full bg-light-blue text-on-light-blue flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]">inventory_2</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-md text-primary-navy tabular-nums">128</span>
+            <span class="text-body-sm text-on-surface-variant">Total</span>
+          </div>
+        </div>
+        <div class="bg-surface-container border border-outline/70 rounded-xl p-gutter-lg shadow-[0_4px_16px_-4px_rgba(15,23,42,0.05)] flex items-center gap-gutter-md">
+          <div class="w-10 h-10 rounded-full bg-success-container text-on-success-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]">verified</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-md text-success tabular-nums">81</span>
+            <span class="text-body-sm text-on-surface-variant">Selesai</span>
+          </div>
+        </div>
+        <div class="bg-surface-container border border-outline/70 rounded-xl p-gutter-lg shadow-[0_4px_16px_-4px_rgba(15,23,42,0.05)] flex items-center gap-gutter-md">
+          <div class="w-10 h-10 rounded-full bg-warning-container text-on-warning-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]">pending_actions</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-md text-on-warning-container tabular-nums">41</span>
+            <span class="text-body-sm text-on-surface-variant">Diproses</span>
+          </div>
+        </div>
+        <div class="bg-surface-container border border-outline/70 rounded-xl p-gutter-lg shadow-[0_4px_16px_-4px_rgba(15,23,42,0.05)] flex items-center gap-gutter-md">
+          <div class="w-10 h-10 rounded-full bg-danger-container text-on-danger-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]">cancel</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-md text-danger tabular-nums">6</span>
+            <span class="text-body-sm text-on-surface-variant">Ditolak</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Average Resolution Time (Ice-Blue Accent Card) -->
+      <section class="bg-light-blue/50 border border-light-blue rounded-xl p-gutter-lg flex items-center justify-between">
+        <div class="flex flex-col gap-0.5">
+          <span class="text-body-sm text-on-light-blue">Rata-rata Waktu Penyelesaian</span>
+          <span class="font-headline text-headline-lg text-primary-navy tabular-nums">2,4 Hari</span>
+        </div>
+        <div class="w-11 h-11 rounded-full bg-surface-container text-primary-navy flex items-center justify-center shadow-sm">
+          <span class="material-symbols-outlined text-[22px]">speed</span>
+        </div>
+      </section>
+
+      <!-- Reports by Category -->
+      <section class="bg-surface-container border border-outline/70 rounded-xl p-gutter-lg shadow-[0_4px_16px_-4px_rgba(15,23,42,0.05)] flex flex-col gap-gutter-md">
+        <h2 class="font-title text-title-md text-on-surface">Laporan Berdasarkan Kategori</h2>
+
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between text-body-sm">
+              <span class="font-label text-on-surface">Jalan Rusak</span>
+              <span class="tabular-nums text-on-surface-variant">48 (37%)</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-surface-subtle overflow-hidden">
+              <div class="h-full bg-primary rounded-full" style="width: 37%"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between text-body-sm">
+              <span class="font-label text-on-surface">Lampu Jalan Mati</span>
+              <span class="tabular-nums text-on-surface-variant">32 (25%)</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-surface-subtle overflow-hidden">
+              <div class="h-full bg-primary-navy rounded-full" style="width: 25%"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between text-body-sm">
+              <span class="font-label text-on-surface">Drainase Tersumbat</span>
+              <span class="tabular-nums text-on-surface-variant">24 (19%)</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-surface-subtle overflow-hidden">
+              <div class="h-full bg-warning rounded-full" style="width: 19%"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between text-body-sm">
+              <span class="font-label text-on-surface">Fasilitas Pendidikan &amp; Kesehatan</span>
+              <span class="tabular-nums text-on-surface-variant">14 (11%)</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-surface-subtle overflow-hidden">
+              <div class="h-full bg-success rounded-full" style="width: 11%"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex justify-between text-body-sm">
+              <span class="font-label text-on-surface">Fasilitas Umum Lainnya</span>
+              <span class="tabular-nums text-on-surface-variant">10 (8%)</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-surface-subtle overflow-hidden">
+              <div class="h-full bg-outline-strong rounded-full" style="width: 8%"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Floating Pill Admin Bottom Navigation -->
+    <div class="fixed bottom-4 inset-x-4 z-20">
+      <nav aria-label="Navigasi Admin" class="bg-surface-container/95 backdrop-blur-md border border-outline/70 rounded-full shadow-lg px-gutter-sm py-gutter-xs flex items-center justify-between">
+        <a href="../09-admin-home/AdminHome.html" aria-label="Beranda" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-[22px]">home</span>
+        </a>
+        <a href="../10-admin-reports/AdminReportManagement.html" aria-label="Laporan" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-[22px]">fact_check</span>
+        </a>
+        <a href="../12-admin-assign/AdminAssignTechnician.html" aria-label="Penugasan" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-[22px]">engineering</span>
+        </a>
+        <a href="../13-admin-statistics/AdminStatistics.html" aria-current="page" class="px-gutter-lg py-gutter-sm rounded-full bg-primary-navy text-on-primary-navy flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">bar_chart</span>
+          <span class="text-label-md font-label">Statistik</span>
+        </a>
+        <a href="../08-profile/Profile.html" aria-label="Profil" class="w-11 h-11 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-[22px]">person</span>
+        </a>
+      </nav>
+    </div>
+  </div>
+
+
+</body></html>
